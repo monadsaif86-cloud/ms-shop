@@ -1,2 +1,1 @@
 # ms-shop
-online platfrom
